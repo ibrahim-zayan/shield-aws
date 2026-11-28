@@ -1,0 +1,12 @@
+output "kms_primary_key_arn" { value = module.kms_primary.key_arn }
+output "kms_standby_key_arn" { value = module.kms_standby.key_arn }
+output "rds_primary_endpoint" { value = module.rds_primary.endpoint }
+output "rds_primary_identifier" { value = module.rds_primary.identifier }
+output "rds_master_secret_arn" { value = module.rds_primary.master_user_secret_arn }
+output "rds_replica_endpoint" { value = one(module.rds_replica[*].endpoint) }
+output "rds_replica_identifier" { value = one(module.rds_replica[*].identifier) }
+output "s3_primary_bucket" { value = module.s3_primary.bucket_id }
+output "s3_standby_bucket" { value = module.s3_standby.bucket_id }
+output "backup_primary_vault" { value = module.backup_vault_primary.name }
+output "backup_standby_vault_arn" { value = module.backup_vault_standby.arn }
+output "backup_plan_id" { value = module.backup_plan.plan_id }

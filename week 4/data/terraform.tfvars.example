@@ -1,0 +1,16 @@
+allowed_account_ids = ["253957900169"]
+
+# Same bucket the team created with the bootstrap stack (holds foundation state).
+state_bucket_name = "REPLACE-WITH-BOOTSTRAP-OUTPUT"
+
+# Review with the team before use.
+db_instance_class          = "db.t3.micro"
+db_multi_az                = true
+db_backup_retention_days   = 7   # AWS Free Plan may reject values above 1
+db_deletion_protection     = false
+db_skip_final_snapshot     = true
+create_replica             = true
+
+# Globally unique bucket names.
+primary_data_bucket_name = "shield-aws-data-primary-REPLACE-SUFFIX"
+standby_data_bucket_name = "shield-aws-data-standby-REPLACE-SUFFIX"
