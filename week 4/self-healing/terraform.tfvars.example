@@ -1,0 +1,3 @@
+allowed_account_ids = ["253957900169"]
+state_bucket        = "REPLACE-WITH-BOOTSTRAP-OUTPUT"
+alert_email         = "" # put a team email to receive alarms
