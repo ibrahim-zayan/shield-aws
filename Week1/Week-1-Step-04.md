@@ -45,3 +45,6 @@ This documentation covers the core tasks completed during Week 1, focusing on de
 
 ### Database Connectivity & Additional Configurations
 ![Connectivity and Security](./Screenshoots/Screenshot%202026-10-19%20224427.png)
+
+### Budget Massage 
+![massage](Screenshoots/budget.jpeg)
