@@ -40,3 +40,7 @@ The "unhealthy host count Notice" alarm is shown in the "OK" state, with alarm a
 An email notification confirms that the alarm transitioned from "OK" to "ALARM" during testing.
 
 ![Email Notification](Screenshoots/WhatsApp%20Image%202026-10-19%20at%208.56.24%20PM.jpeg)
+
+
+5. Budget screen 
+![massage](Screenshoots/budget.jpeg)
